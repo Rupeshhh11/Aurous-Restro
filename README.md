@@ -24,16 +24,28 @@ Most restaurant websites today look very modern on a PC, but when you open them 
 
 ## Customer side (mobile view)
 
-| | |
-| --- | --- |
-| <img src="assets/screenshots/mobile-home.jpg" width="220"><br>**Home**<br>Hero section with *Reserve Table* and *Explore Menu* buttons, and a bottom navigation bar | <img src="assets/screenshots/mobile-vibe.jpg" width="220"><br>**Vibe and Gallery**<br>Banner and photo gallery with likes and a full-screen viewer |
-| <img src="assets/screenshots/mobile-menu.jpg" width="220"><br>**Live Menu**<br>Category filters, Veg / Non-Veg filter, prices, and tap to add | <img src="assets/screenshots/mobile-map.jpg" width="220"><br>**Map**<br>Restaurant location with an *Open in Maps* button |
+### Browse
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/screenshots/mobile-home.jpg" width="200"><br><b>Home</b></td>
+    <td align="center"><img src="assets/screenshots/mobile-vibe.jpg" width="200"><br><b>Vibe gallery</b></td>
+    <td align="center"><img src="assets/screenshots/mobile-menu.jpg" width="200"><br><b>Live menu</b></td>
+    <td align="center"><img src="assets/screenshots/mobile-map.jpg" width="200"><br><b>Map</b></td>
+  </tr>
+</table>
 
 ### Scan to order and reserve a table
 
-| | | | |
-| --- | --- | --- | --- |
-| <img src="assets/screenshots/mobile-table-setup.jpg" width="170"><br>Enter table number and 4-digit access code | <img src="assets/screenshots/mobile-reserve.jpg" width="170"><br>Reserve a table with date, time, guests, and occasion | <img src="assets/screenshots/mobile-pending.jpg" width="170"><br>Booking status: Pending | <img src="assets/screenshots/mobile-confirmed.jpg" width="170"><br>Booking status: Confirmed |
+<table>
+  <tr>
+    <td align="center"><img src="assets/screenshots/mobile-table-setup.jpg" width="160"><br><b>Table setup</b></td>
+    <td align="center"><img src="assets/screenshots/mobile-order.jpg" width="160"><br><b>Add to order</b></td>
+    <td align="center"><img src="assets/screenshots/mobile-reserve.jpg" width="160"><br><b>Reserve</b></td>
+    <td align="center"><img src="assets/screenshots/mobile-pending.jpg" width="160"><br><b>Pending</b></td>
+    <td align="center"><img src="assets/screenshots/mobile-confirmed.jpg" width="160"><br><b>Confirmed</b></td>
+  </tr>
+</table>
 
 **Features**
 
