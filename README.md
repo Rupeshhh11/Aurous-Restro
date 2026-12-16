@@ -105,6 +105,8 @@ The dashboard is protected by an admin login and is designed to be simple to use
 | Data validation | `schemas.py` |
 | Hosting | Render |
 
+How it was built: The frontend (design, mobile layout, and all pages) was designed and built by me. The backend was built with AI assistance while I was learning Python backend development.
+
 ## Project Structure
 
 ```
